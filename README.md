@@ -12,4 +12,4 @@ I want to use GitHub to [your goal]
 ##Connect with me
 [My LinkedIn](your-linked in-url)
 
-Inspired by [AI Product Academy](https://github.com/melaniemaguire/ai-product-academy-toolkit)
+Inspired by [AI Product Academy](https://github.com/marilynika/ai-product-academy-toolkit)
